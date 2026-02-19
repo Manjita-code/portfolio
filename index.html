@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manjita Singh Chauhan | Data Science Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+    background: radial-gradient(circle at top, #111827, #020617);
+    color:#E5E7EB;
+    overflow-x:hidden;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(2,6,23,0.6);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+nav a{
+    text-decoration:none;
+    color:#cbd5e1;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover{ color:#38BDF8; }
+
+/* ===== HERO ===== */
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 10%;
+}
+
+.hero-text{ max-width:520px; }
+
+.hero-text h1{
+    font-size:3rem;
+    margin-bottom:15px;
+    background: linear-gradient(90deg, #38BDF8, #818CF8);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-text h3{
+    color:#38BDF8;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.hero-text p{
+    margin-bottom:25px;
+    color:#94A3B8;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    padding:13px 28px;
+    background:linear-gradient(135deg,#38BDF8,#6366F1);
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:600;
+    display:inline-block;
+    transition:all 0.3s ease;
+    box-shadow:0 10px 30px rgba(56,189,248,0.25);
+}
+.btn:hover{
+    transform:translateY(-3px) scale(1.03);
+    box-shadow:0 20px 40px rgba(56,189,248,0.45);
+}
+
+/* ===== CIRCULAR IMAGE ===== */
+.hero-img img{
+    width:340px;
+    height:340px;
+    object-fit:cover;
+    border-radius:50%;
+    border:3px solid #38BDF8;
+    box-shadow:0 0 40px rgba(56,189,248,0.35);
+}
+
+/* ===== SECTIONS ===== */
+section{ padding:90px 10%; }
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.2rem;
+    background: linear-gradient(90deg, #38BDF8, #818CF8);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* ===== PROJECT GRID ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(17,24,39,0.7);
+    backdrop-filter:blur(16px);
+    padding:28px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,0.06);
+    transition:0.35s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(56,189,248,0.5);
+    box-shadow:0 25px 50px rgba(0,0,0,0.6);
+}
+
+.card p{
+    color:#9CA3AF;
+    line-height:1.6;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:14px;
+    color:#38BDF8;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* ===== SKILLS ===== */
+.skill-tag{
+    padding:8px 18px;
+    background:rgba(56,189,248,0.12);
+    color:#38BDF8;
+    border-radius:999px;
+    font-weight:600;
+    border:1px solid rgba(56,189,248,0.25);
+    white-space:nowrap;
+}
+
+.skills-center{
+    max-width:1000px;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:14px;
+}
+
+/* ===== CONTACT ===== */
+#contact p a{ color:#38BDF8; text-decoration:none; }
+#contact p a:hover{ text-decoration:underline; }
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:35px;
+    margin-top:40px;
+    background:rgba(2,6,23,0.7);
+    color:#94A3B8;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:900px){
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+    .hero-img img{
+        margin-top:30px;
+        width:240px;
+        height:240px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div><strong>Manjita</strong></div>
+    <div>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <div class="hero-text">
+        <h1>Hi, I'm Manjita Singh Chauhan 👩‍💻</h1>
+        <h3><span id="typing"></span></h3>
+        <p>
+            MCA (Software Engineering) student passionate about Machine Learning,
+            AI systems and problem solving. Built ML projects with 85–88% accuracy
+            and solved 400+ DSA problems.
+        </p>
+        <a href="Manjita_Resume.pdf" download class="btn">Download Resume</a>
+    </div>
+
+    <div class="hero-img">
+        <img src="profile.jpg" alt="Profile">
+    </div>
+</header>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Sport Personality Classification</h3>
+<p>
+Built a machine learning model to classify sports personalities using image-based
+features. Implemented SVM and Random Forest algorithms with proper data
+preprocessing and feature extraction. Achieved <strong>85% accuracy</strong> and
+performed model evaluation using cross-validation.
+</p>
+<a href="https://github.com/YOUR_GITHUB_LINK" target="_blank">GitHub →</a>
+</div>
+
+<div class="card">
+<h3>Face Acne Detection (CNN)</h3>
+<p>
+Developed a deep learning CNN model using TensorFlow to detect facial acne
+from images. Trained on a custom dataset of 700+ images with image
+augmentation and preprocessing. The model achieved <strong>88% accuracy</strong>
+and can assist in basic skin health analysis.
+</p>
+<a href="https://github.com/YOUR_GITHUB_LINK" target="_blank">GitHub →</a>
+</div>
+
+</div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-center">
+<span class="skill-tag">C++</span>
+<span class="skill-tag">Python</span>
+<span class="skill-tag">SQL</span>
+<span class="skill-tag">Machine Learning</span>
+<span class="skill-tag">Classification</span>
+<span class="skill-tag">Regression</span>
+<span class="skill-tag">Supervised Learning</span>
+<span class="skill-tag">Unsupervised Learning</span>
+<span class="skill-tag">Scikit-learn</span>
+<span class="skill-tag">TensorFlow</span>
+<span class="skill-tag">OpenCV</span>
+<span class="skill-tag">NumPy</span>
+<span class="skill-tag">Pandas</span>
+<span class="skill-tag">Matplotlib</span>
+<span class="skill-tag">Flask</span>
+<span class="skill-tag">NLP</span>
+<span class="skill-tag">NLTK</span>
+<span class="skill-tag">Prompt Engineering</span>
+<span class="skill-tag">LLM APIs</span>
+<span class="skill-tag">OpenAI</span>
+<span class="skill-tag">Gemini</span>
+<span class="skill-tag">Data Cleaning</span>
+<span class="skill-tag">Data Preprocessing</span>
+<span class="skill-tag">Feature Engineering</span>
+<span class="skill-tag">Jupyter Notebook</span>
+<span class="skill-tag">Git</span>
+<span class="skill-tag">GitHub</span>
+<span class="skill-tag">AWS EC2</span>
+<span class="skill-tag">AWS S3</span>
+<span class="skill-tag">AWS Lambda</span>
+<span class="skill-tag">AWS RDS</span>
+<span class="skill-tag">DSA</span>
+</div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<p style="text-align:center; line-height:1.8;">
+📧 <a href="mailto:manjitasinghchauhan913@gmail.com">
+manjitaasinghchauhan913@gmail.com</a><br>
+
+🔗 <a href="https://linkedin.com/in/manjita-singh-chauhan-2716b9182" target="_blank">
+LinkedIn Profile</a><br>
+
+💻 <a href="https://leetcode.com/u/MANJITA/" target="_blank">
+LeetCode Profile</a>
+</p>
+</section>
+
+<footer>
+© 2026 Manjita Singh Chauhan
+</footer>
+
+<script>
+const roles=[
+"AI & Data Science Enthusiast",
+"Machine Learning Developer",
+"DSA Problem Solver"
+];
+
+let i=0,j=0,currentRole="",isDeleting=false;
+
+function typeEffect(){
+const typing=document.getElementById("typing");
+currentRole=roles[i];
+
+if(!isDeleting){
+typing.textContent=currentRole.substring(0,j++);
+if(j>currentRole.length){
+isDeleting=true;
+setTimeout(typeEffect,1200);
+return;
+}
+}else{
+typing.textContent=currentRole.substring(0,j--);
+if(j===0){
+isDeleting=false;
+i=(i+1)%roles.length;
+}
+}
+setTimeout(typeEffect,isDeleting?40:80);
+}
+typeEffect();
+</script>
+
+</body>
+</html>
